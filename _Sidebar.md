@@ -1,2 +1,5 @@
 ## [🏠 Home](https://github.com/Khdulkadir/pleasurable-ui/wiki)
 ## ➰ Iteratie 1 (13-17 apr)
+* [🤔 Analyseren](https://github.com/Khdulkadir/pleasurable-ui/wiki)
+* [✍ Ontwerpen](https://github.com/Khdulkadir/pleasurable-ui/wiki)
+* [🛠️ Bouwen](https://github.com/Khdulkadir/pleasurable-ui/wiki)
