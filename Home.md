@@ -4,7 +4,7 @@
 * 🛠️ [Bouwen](https://github.com/Khdulkadir/pleasurable-ui/wiki/3.-Bouwen)
 * ⚙️ [Integreren](https://github.com/Khdulkadir/pleasurable-ui/wiki/4.-Integreren)
 * 📊 [Testen](https://github.com/Khdulkadir/pleasurable-ui/wiki/5.-Testen)
-* 🫱🏼‍🫲🏻 [Samenwerking](https://github.com/Khdulkadir/pleasurable-ui/wiki/5.-Samenwerking)
+* 🤝 [Samenwerking](https://github.com/Khdulkadir/pleasurable-ui/wiki/5.-Samenwerking)
 
 ## Definitions of Done
 - [ ]  Je hebt je website samen ontworpen en gemaakt en de website is online gepubliceerd
