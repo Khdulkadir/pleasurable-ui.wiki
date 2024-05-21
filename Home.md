@@ -1,5 +1,5 @@
 # Pleasurable Interface
-Ontwerp en maak voor een opdrachtgever een interface waar gebruikers blij van worden
+Ontwerp en maak voor een opdrachtgever een interface waar gebruikers blij van worden.
 
 ## Inhoudsopgave
 * 🤔 [Analyseren](https://github.com/Khdulkadir/pleasurable-ui/wiki/1.-Analyseren)
