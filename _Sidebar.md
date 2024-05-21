@@ -7,3 +7,9 @@
 
 ## ➰ Iteratie 2 (20-24 mei)
 * [🤔 Analyseren](https://github.com/Khdulkadir/pleasurable-ui/wiki/1.-analyseren#iteratie-2)
+* [✍ Ontwerpen](https://github.com/Khdulkadir/pleasurable-ui/wiki/2.-ontwerpen#iteratie-2)
+* [🛠️ Bouwen](https://github.com/Khdulkadir/pleasurable-ui/wiki/3.-bouwen#iteratie-2)
+* [⚙️ Integreren](https://github.com/Khdulkadir/pleasurable-ui/wiki/4.-Integreren)
+
+
+
