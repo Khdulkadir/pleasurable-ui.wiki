@@ -14,4 +14,5 @@
 ## ➰ Iteratie 3 (27-29 mei)
 * [🛠️ Bouwen](https://github.com/Khdulkadir/pleasurable-ui/wiki/3.-bouwen#iteratie-3)
 * [⚙️ Integreren](https://github.com/Khdulkadir/pleasurable-ui/wiki/4.-Integreren)
+* [✍ Ontwerpen](https://github.com/Khdulkadir/pleasurable-ui/wiki/2.-ontwerpen#iteratie-3)
 
